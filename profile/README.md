@@ -22,10 +22,11 @@ Nothing is inferred per request and nothing is invented by a language model.
 
 | Repository | What's inside |
 | --- | --- |
-| [`ascendant-ts`](https://github.com/astro-ascendant/ascendant-ts) | Effect-first TypeScript library. Calculates placements once, then derives charts, Vimshottari, Chara and Sthira dasha, Ashtakavarga, Jaimini, and transits from that shared calculation. |
-| [`ascendant-py`](https://github.com/astro-ascendant/ascendant-py) | Python library returning plain dictionaries and lists: charts, dashas, yogas, Ashtakavarga, and a seven-karaka Jaimini core. |
-| [`skills`](https://github.com/astro-ascendant/skills) | Agent skills and plugins that save a birth record once, then answer questions from the stored chart with citations. Works with OpenCode, Claude Code, Codex, Cursor, Copilot, and ChatGPT. |
-| [`website`](https://github.com/astro-ascendant/website) | Documentation site and the birth chart generator. |
+| [ascendant-ts](https://github.com/astro-ascendant/ascendant-ts) | Sidereal astrology engine for TypeScript, built on Effect. Compute once, reuse everywhere. |
+| [ascendant-py](https://github.com/astro-ascendant/ascendant-py) | Sidereal astrology in Python, with simple dict and list output. |
+| [skills](https://github.com/astro-ascendant/skills) | Lets your AI assistant read your birth chart and cite its sources. |
+| [website](https://github.com/astro-ascendant/website) | Generate your birth chart online, with docs alongside. |
+
 
 ## Features
 - Named methods you can repeat. TypeScript supports 39 ayanamsas and 13 house systems. Python supports 7 ayanamsas and 5 house systems. Select a method to check its results.
